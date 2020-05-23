@@ -1,5 +1,3 @@
-## SerenityOS build instructions
-
 ### Prerequisites
 
 #### Linux prerequisites
